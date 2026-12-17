@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="baseBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#27272A" />
+      <stop offset="100%" stop-color="#111114" />
+    </linearGradient>
+    <linearGradient id="keyDeck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#323236" />
+      <stop offset="100%" stop-color="#1E1E22" />
+    </linearGradient>
+    <linearGradient id="caretBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="40%" stop-color="#0A84FF" />
+      <stop offset="100%" stop-color="#0066CC" />
+    </linearGradient>
+    <linearGradient id="deckRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.22)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0.03)" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer macOS squircle keycap housing -->
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#baseBg)" />
+
+  <!-- Subtle bottom bevel shadow for physical keycap depth -->
+  <rect x="44" y="42" width="424" height="414" rx="88" fill="#09090B" opacity="0.55" />
+
+  <!-- Raised keycap top surface -->
+  <rect
+    x="44"
+    y="32"
+    width="424"
+    height="410"
+    rx="86"
+    fill="url(#keyDeck)"
+    stroke="url(#deckRim)"
+    stroke-width="3"
+  />
+
+  <!-- Crisp geometric macOS Command glyph -->
+  <path
+    d="M 193 176 A 32 32 0 1 0 161 208 H 289 A 32 32 0 1 0 257 176 V 304 A 32 32 0 1 0 289 272 H 161 A 32 32 0 1 0 193 304 Z"
+    fill="none"
+    stroke="#F8FAFC"
+    stroke-width="24"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Active macOS blue text editing caret -->
+  <rect x="366" y="132" width="30" height="216" rx="15" fill="url(#caretBlue)" />
+</svg>
